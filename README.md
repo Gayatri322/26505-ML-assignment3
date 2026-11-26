@@ -1,5 +1,5 @@
 # ML Assignment 3: MLPs, CNNs, Autoencoders on CIFAR10
-Name: YOUR NAME | Roll number: YOUR ROLL
+Name:K GAYATRI SUPRAJA | Roll number: M26ECM505
 
 ## Reproduce
 1. Open notebook.ipynb in Google Colab (GPU runtime).
